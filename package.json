@@ -131,7 +131,7 @@
     "snyk-swiftpm-plugin": "1.5.1",
     "strip-ansi": "^6.0.1",
     "tar": "^7.5.8",
-    "uuid": "^8.3.2",
+    "uuid": "^14.0.0",
     "wrap-ansi": "^5.1.0"
   },
   "devDependencies": {
@@ -148,7 +148,7 @@
     "@types/sinon": "^7.5.0",
     "@typescript-eslint/eslint-plugin": "^4.30.0",
     "@typescript-eslint/parser": "^4.30.0",
-    "@yao-pkg/pkg": "6.19.0",
+    "@yao-pkg/pkg": "6.21.0",
     "ajv": "^8.18.0",
     "ajv-draft-04": "^1.0.0",
     "body-parser": "^1.19.0",
@@ -176,7 +176,7 @@
     "prettier": "^3.3.3",
     "proxyquire": "^1.7.4",
     "sinon": "^4.0.0",
-    "tap": "^19.0.2",
+    "tap": "^21.7.4",
     "ts-jest": "29.1.2",
     "ts-loader": "^9.5.1",
     "ts-node": "^10.9.2",
